@@ -426,34 +426,82 @@ docker run -p 5000:3000 agrisense:latest
 
 ---
 
-## Screenshots (Optional)
+## Screenshots & Features in Action
 
-### Landing Page
-![AgriSense Landing](./frontend/public/placeholder-logo.svg)
-*3D glassmorphic hero with product showcase*
+### 🎨 Dashboard Overview - Main Intelligence Hub
+**Location:** http://localhost:3000/dashboard
 
-### Dashboard Overview - Main Intelligence Hub
-![AgriSense Dashboard](./dashboard-screenshot.png)
-*Complete dashboard with 5 core modules:*
+The main dashboard provides a unified interface with 5 core modules:
 - 🌾 **Regional AI Crop Recommendation** (Featured) - Optimal crops based on soil, region, moisture & season
-- 🔍 **Field Diagnostics** - Digital twin, leaf scans & disease detection
+- 🔍 **Field Diagnostics** - Digital twin visualization, leaf scans & disease detection  
 - 📊 **Market Decision** - Live prices, availability, yield risk & sell/hold recommendations
-- 💬 **AI Companion** - Chat assistant for farm queries
-- **Location & Weather Status** - Maharashtra, IN with real-time weather updates
-- **Multi-language Support** - English toggle with support for Hindi, Kannada, Telugu, Tamil, Marathi
-- **User Controls** - Farmer role selector, language switcher, logout
+- 💬 **AI Companion** - Chat assistant for farm queries in vernacular languages
+- **Real-time Status Bar** - Location (Maharashtra, IN), Weather (27°C, Heavy rain risk, 86.5mm), Language toggle (English), User role (shreya - seller)
 
-### Disease Diagnosis
-![Leaf Disease Detection](./frontend/public/leaf-blight.png)
-*Multi-photo upload with AI-powered disease classification*
+---
 
-### Market Decision Hub
-![Market Pricing & Recommendations](./frontend/public/placeholder.jpg)
-*Real-time mandi prices with "SELL NOW" / "HOLD" engine*
+### 📊 Market Decision Hub - Smart Sell/Hold Engine
+**URL:** http://localhost:3000/dashboard/market
 
-### AI Companion Chat
-![Vernacular Chatbot](./frontend/public/placeholder.jpg)
-*Multi-language AI agronomist with speech-to-text support*
+**Features Visible:**
+- **Live Mandi Integration:** Shows current Agmarknet prices in real-time
+  - Example: Tomatoes @ ₹2,400 per quintal
+  - Price trend indicator: -46.67% recent move (visual red warning)
+  
+- **Crop Selector:** Quick toggle between Tomatoes, Wheat, Onions (multi-crop support)
+
+- **Three Key Metrics Dashboard:**
+  1. **💰 CURRENT MANDI PRICE** - Real-time pricing from farmer.in API
+  2. **🏪 AVAILABILITY** - Market status & live trading locations (Andhra Pradesh, Karnataka)
+  3. **🟢 SELL / HOLD Recommendation Engine:**
+     - Bright green "SELL NOW" button when conditions are optimal
+     - Risk indicator: "₹2,400 · high rain risk"
+     - "VIEW BUYERS" link to connect with bulk buyers
+     - Forecast analysis: "High rain risk near Maharashtra (≈86.5 mm next 3 days)"
+
+- **Mandi Price Analytics** - Historical price trends (line chart visualization)
+- **Yield & Risk Assessment** - Projected impact analysis if crop not harvested
+- **Live Status Badge** - Shows real-time data updates
+
+---
+
+### 🌾 Field Diagnostics - Disease Detection
+**URL:** http://localhost:3000/dashboard/field
+
+**AI-Powered Disease Detection Features:**
+- Multi-photo leaf image upload interface
+- Computer vision analysis using HuggingFace Vision Transformers
+- Severity scoring (0-100 scale) for detected diseases
+- Remedy workflow generation with treatment recommendations
+- Field Health Vitality Index aggregation
+
+---
+
+### 💬 AI Companion Chatbot
+**URL:** http://localhost:3000/dashboard/companion
+
+**Multi-language Vernacular Assistant:**
+- Real-time chat interface optimized for farmers
+- Speech-to-text input (browser Web Speech API)
+- Support for 6 regional Indian languages:
+  - Hindi, Kannada, Telugu, Tamil, Marathi, English
+- Context-aware responses based on farmer's field data
+- Powered by OpenAI GPT-4o-mini (with offline fallback)
+
+---
+
+### 🚀 Tech Stack Visualization
+
+**Architecture shown in dashboard:**
+- **Backend APIs** running on Express.js (http://localhost:5000)
+- **Frontend** Next.js with TypeScript (http://localhost:3000)
+- **Real-time data flows** from multiple APIs:
+  - Agmarknet (live mandi prices)
+  - Open-Meteo (weather forecasts)
+  - SoilGrids (soil data)
+  - Firebase (authentication)
+
+
 
 ---
 
