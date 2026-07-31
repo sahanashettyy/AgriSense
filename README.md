@@ -23,8 +23,8 @@ Traditional agritech solutions are often segmented (disease detection OR market 
 
 ## Team
 
-**Team Name:** AgriSense Dev Team  
-**Members:** Shreya & Contributors
+**Team Name:** BitbyBit 
+**Members:** Shreya T and Sahana Shetty
 
 ---
 
