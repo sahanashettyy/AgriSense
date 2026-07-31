@@ -5,7 +5,6 @@
 ---
 
 ## Problem Statement Chosen
-
 **AgriSense — AI Farm Companion for Crop Health & Fair Pricing**
 
 ### Domain
