@@ -1,0 +1,27 @@
+{
+  "name": "agrisense-backend",
+  "version": "1.0.0",
+  "description": "AgriSense — lightweight Express backend for AgriTech crop diagnosis, market advice, and vernacular support",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agritech",
+    "express",
+    "hackathon"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.2.0"
+  }
+}
