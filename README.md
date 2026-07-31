@@ -432,9 +432,16 @@ docker run -p 5000:3000 agrisense:latest
 ![AgriSense Landing](./frontend/public/placeholder-logo.svg)
 *3D glassmorphic hero with product showcase*
 
-### Dashboard Overview
-![AgriSense Dashboard](./frontend/public/placeholder.svg)
-*Farmer dashboard with field status, market trends, and AI chatbot*
+### Dashboard Overview - Main Intelligence Hub
+![AgriSense Dashboard](./dashboard-screenshot.png)
+*Complete dashboard with 5 core modules:*
+- 🌾 **Regional AI Crop Recommendation** (Featured) - Optimal crops based on soil, region, moisture & season
+- 🔍 **Field Diagnostics** - Digital twin, leaf scans & disease detection
+- 📊 **Market Decision** - Live prices, availability, yield risk & sell/hold recommendations
+- 💬 **AI Companion** - Chat assistant for farm queries
+- **Location & Weather Status** - Maharashtra, IN with real-time weather updates
+- **Multi-language Support** - English toggle with support for Hindi, Kannada, Telugu, Tamil, Marathi
+- **User Controls** - Farmer role selector, language switcher, logout
 
 ### Disease Diagnosis
 ![Leaf Disease Detection](./frontend/public/leaf-blight.png)
