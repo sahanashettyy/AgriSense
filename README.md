@@ -23,6 +23,7 @@ Traditional agritech solutions are often segmented (disease detection OR market 
 ## Team
 
 **Team Name:** BitbyBit 
+
 **Members:** Shreya T and Sahana Shetty
 
 ---
