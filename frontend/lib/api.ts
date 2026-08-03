@@ -1,11 +1,14 @@
 /**
  * AgriSense frontend → Express backend client.
- * Default: http://localhost:5000
+ * On Vercel: uses relative /api path (same domain)
+ * Local: http://localhost:5000
  */
 
 const API_BASE =
   (typeof process !== "undefined" && process.env.NEXT_PUBLIC_API_URL) ||
-  "http://localhost:5000";
+  (typeof window !== "undefined" && window.location.hostname !== "localhost"
+    ? "/api"
+    : "http://localhost:5000");
 
 export const REGION_LABELS: Record<string, string> = {
   punjab: "Punjab",
