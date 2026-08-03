@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowRight, Globe, Leaf, Sparkles, LogIn, UserPlus } from 'lucide-react'
+import { Globe, Leaf, Sparkles, LogIn, UserPlus } from 'lucide-react'
 import { useLanguage } from '@/lib/language-context'
 import { LOCALES } from '@/lib/i18n'
 import { cn } from '@/lib/utils'

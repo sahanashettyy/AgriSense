@@ -82,8 +82,7 @@ export function SellBuyersModal({
       document.removeEventListener('keydown', onKey)
       document.body.style.overflow = ''
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [open])
+  }, [open, resetAndClose])
 
   useEffect(() => {
     if (!open) {

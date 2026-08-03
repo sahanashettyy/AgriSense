@@ -67,9 +67,7 @@ export function CropRecommendation() {
 
   useEffect(() => {
     void runLive()
-    // intentionally only re-run when region changes; button handles manual refresh
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [regionId])
+  }, [runLive, regionId])
 
   // Keep UI selectors in sync after first live response (once)
   useEffect(() => {

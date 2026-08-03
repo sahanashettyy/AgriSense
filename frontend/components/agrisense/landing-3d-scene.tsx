@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Leaf, Droplets, Sun, Layers, ShieldCheck, Sparkles, Brain, ArrowUpRight } from 'lucide-react'
+import { Leaf, Droplets, Sun, Layers, ShieldCheck, Brain, ArrowUpRight } from 'lucide-react'
 
 export function Landing3DScene() {
   const [mouseOffset, setMouseOffset] = useState({ x: 0, y: 0 })

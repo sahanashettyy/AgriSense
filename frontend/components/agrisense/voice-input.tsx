@@ -25,12 +25,13 @@ export function VoiceInput({ onTranscript, disabled = false, className }: VoiceI
   const { locale } = useLanguage()
   const [isListening, setIsListening] = useState(false)
   const [supported, setSupported] = useState(true)
-  const [recognition, setRecognition] = useState<any>(null)
+  const [recognition, setRecognition] = useState<SpeechRecognition | null>(null)
 
   useEffect(() => {
     if (typeof window === 'undefined') return
     const SpeechRecognition =
-      (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition
+      (window as Window & { SpeechRecognition?: typeof SpeechRecognition }).SpeechRecognition ||
+      (window as Window & { webkitSpeechRecognition?: typeof SpeechRecognition }).webkitSpeechRecognition
 
     if (!SpeechRecognition) {
       setSupported(false)
@@ -42,7 +43,7 @@ export function VoiceInput({ onTranscript, disabled = false, className }: VoiceI
     rec.interimResults = false
     rec.lang = LOCALE_SPEECH_MAP[locale] || 'en-IN'
 
-    rec.onresult = (event: any) => {
+    rec.onresult = (event: SpeechRecognitionEvent) => {
       const transcript = event.results[0]?.[0]?.transcript
       if (transcript) {
         onTranscript(transcript)
@@ -50,7 +51,7 @@ export function VoiceInput({ onTranscript, disabled = false, className }: VoiceI
       setIsListening(false)
     }
 
-    rec.onerror = (event: any) => {
+    rec.onerror = (event: SpeechRecognitionErrorEvent) => {
       console.warn('[VoiceInput] Speech recognition error:', event.error)
       setIsListening(false)
     }

@@ -232,8 +232,6 @@ export function AgriSenseCinematicHero() {
             preload="auto"
             controls={false}
             disablePictureInPicture
-            // @ts-expect-error React DOM attribute
-            disableRemotePlayback
             onError={() => setVideoSrc(DISEASE_VIDEO_FALLBACK)}
             className="pointer-events-none h-full w-full object-cover"
             style={{ pointerEvents: 'none', objectFit: 'cover' }}

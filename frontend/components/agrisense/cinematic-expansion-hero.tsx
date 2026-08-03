@@ -54,7 +54,6 @@ export function CinematicExpansionHero() {
 
   const indicatorTop = viewport.h / 2 + displayMediaH / 2 + 34
 
-  const titleTravel = isMobile ? 180 : 150
   const bgScale = 1 + 0.05 * progress
   const bgOpacity = Math.max(0.28, 1 - progress)
   const overlayOpacity = Math.max(
@@ -74,11 +73,9 @@ export function CinematicExpansionHero() {
     const clamped = Math.max(0, Math.min(1, p))
     progressRef.current = clamped
     setProgress(clamped)
-    try {
-      if (clamped < 1) {
-        window.scrollTo(0, 0)
-      }
-    } catch {}
+    if (clamped < 1) {
+      window.scrollTo(0, 0)
+    }
   }, [])
 
   useEffect(() => {
@@ -172,9 +169,7 @@ export function CinematicExpansionHero() {
     body.style.overflow = 'hidden'
     body.style.overscrollBehavior = 'none'
     html.style.overflow = 'hidden'
-    try {
-      window.scrollTo(0, 0)
-    } catch {}
+    window.scrollTo(0, 0)
     return () => {
       body.style.overflow = originalBodyOverflow
       body.style.overscrollBehavior = originalBodyOverscroll

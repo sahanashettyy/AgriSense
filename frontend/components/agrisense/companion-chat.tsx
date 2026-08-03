@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type Dispatch, type SetStateAction } from 'react'
 import { Bot, Send, Sparkles, X, MessageCircle, Loader2 } from 'lucide-react'
 import { type ChatMessage } from '@/lib/agrisense-data'
 import { postChatbot } from '@/lib/api'
@@ -209,7 +209,7 @@ function ChatInput({
   disabled,
 }: {
   input: string
-  setInput: (v: string) => void
+  setInput: Dispatch<SetStateAction<string>>
   onSend: (text: string) => void
   placeholder: string
   disabled?: boolean
